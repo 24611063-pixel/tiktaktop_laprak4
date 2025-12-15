@@ -1,0 +1,232 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1E293B;
+}
+
+/* =========================
+   NAVBAR (SOFT ORANGE)
+========================= */
+.navbar {
+    background: linear-gradient(
+        to right,
+        rgba(211, 147, 37, 0.9),
+        rgba(251, 146, 60, 0.9)
+    );
+    height: 60px;
+    padding: 0;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.28);
+}
+
+.navbar .container {
+    max-width: 100%;
+    padding-left: 16px;
+    padding-right: 24px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* =========================
+   LOGO + BRAND
+========================= */
+.logo-navbar {
+    height: 48px;
+    width: auto;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-weight: 800;
+    color: white !important;
+    letter-spacing: 0.4px;
+}
+
+/* =========================
+   MENU NAVBAR
+========================= */
+.navbar .nav-link {
+    color: rgba(255,255,255,0.95);
+    font-weight: 500;
+    margin-left: 18px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #1E293B;
+}
+
+.dropdown-menu {
+    border-radius: 10px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero-section {
+    min-height: 100vh;
+    padding-top: 140px;          /* judul diturunin dikit */
+    color: white;
+    text-align: center;
+}
+
+/* =========================
+   HERO HEADLINE (DIPERKUAT)
+========================= */
+.hero-section h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.6rem;           /* sedikit lebih kecil, lebih elegan */
+    font-weight: 800;
+    letter-spacing: 0.6px;
+
+    margin-top: 20px;
+    margin-bottom: 22px;
+
+    /* SHADOW DITEKANIN & BERLAPIS */
+    text-shadow:
+        0 3px 6px rgba(0,0,0,0.65),
+        0 8px 18px rgba(0,0,0,0.55),
+        0 18px 40px rgba(0,0,0,0.45);
+}
+
+/* =========================
+   HERO SUBTEXT
+========================= */
+.hero-section p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.7;
+    opacity: 0.95;
+
+    max-width: 800px;
+    margin: 0 auto;
+
+    text-shadow:
+        0 2px 6px rgba(0,0,0,0.45),
+        0 6px 16px rgba(0,0,0,0.35);
+}
+
+/* =========================
+   SERVICE / INFORMASI LAYANAN
+========================= */
+.service-section {
+    padding: 60px 0;
+}
+
+.service-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0A2540;
+    margin-bottom: 6px;
+}
+
+.service-subtitle {
+    font-size: 1rem;
+    color: #FB923C;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.service-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.service-list li {
+    margin-bottom: 12px;
+    padding-left: 30px;
+    position: relative;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.service-list li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: #22C55E;
+    font-weight: bold;
+}
+
+.service-meta {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+.service-section .btn {
+    padding: 12px 28px;
+    font-weight: 600;
+    border-radius: 10px;
+    background-color: #2563EB;
+    border: none;
+    box-shadow: 0 8px 22px rgba(37,99,235,0.35);
+}
+
+.service-section .btn:hover {
+    background-color: #1E40AF;
+    transform: translateY(-2px);
+}
+
+.service-illustration {
+    font-size: 90px;
+    opacity: 0.9;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    background: linear-gradient(
+        to right,
+        rgba(211, 147, 37, 0.95),
+        rgba(251, 146, 60, 0.95)
+    );
+    color: white;
+    padding: 50px 0 30px;
+    margin-top: 100px;
+}
+
+.footer-title {
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 0.4px;
+}
+
+.footer-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+.footer-social a {
+    display: inline-block;
+    margin-right: 15px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    text-decoration: underline;
+}
+
+.footer-line {
+    border-color: rgba(255,255,255,0.4);
+    margin: 20px 0;
+}
+
+.footer-copy {
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin: 0;
+}
